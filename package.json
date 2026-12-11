@@ -1,0 +1,10 @@
+{
+    "name": "seongxinstadl",
+    "version": "1.0.0",
+    "description": "SeongX Instagram Media API",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": "22.x"
+    }
+}
